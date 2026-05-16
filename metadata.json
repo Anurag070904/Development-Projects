@@ -1,0 +1,12 @@
+{
+  "name": "StayNest",
+  "description": "A premium rental marketplace for PGs and Flats featuring AI-powered location recommendations, real-time chat, and an integrated owner dashboard with Google Maps support.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
